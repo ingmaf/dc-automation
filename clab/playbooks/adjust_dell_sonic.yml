@@ -64,4 +64,4 @@
       when: output.stdout
       vars:
         model: "{{ output.stdout | regex_search('DellEMC-([0-9a-zA-Z]+)-', '\\1') | first | lower }}"
-        model_group: "{{ 'dellemc_sonic_' + model }}"
+        model_group: "{{ 'dellemc_' + model }}"
