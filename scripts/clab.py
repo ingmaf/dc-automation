@@ -10,7 +10,7 @@ import logging
 from pathlib import Path
 import yaml
 
-CSV = "docs/topology.csv"
+CSV = "docs/test_topology.csv"
 MGMT = "clab/mgmt.yml"
 GROUPS = "clab/groups.yml"
 NODES = "clab/nodes.yml"
