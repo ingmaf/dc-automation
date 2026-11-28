@@ -14,7 +14,7 @@
       changed_when: output.rc != 0
 
 - name: SET HKSKU FOR DELL S5232F-ON SWITCHES
-  hosts: dellemc_sonic_s5232f
+  hosts: dell_sonic:&dellemc_s5232f
   tasks:
     - name: Execute command to set HWSKU
       become: true
@@ -24,7 +24,7 @@
       ignore_errors: true
 
 - name: SET HKSKU FOR DELL S5224F-ON SWITCHES
-  hosts: dellemc_sonic_s5224f
+  hosts: dell_sonic:&dellemc_s5224f
   tasks:
     - name: Execute command to set HWSKU
       become: true
@@ -34,7 +34,7 @@
       ignore_errors: true
 
 - name: SET HKSKU FOR DELL S5212F-ON SWITCHES
-  hosts: dellemc_sonic_s5212f
+  hosts: dell_sonic:&dellemc_s5212f
   tasks:
     - name: Execute command to set HWSKU
       become: true
