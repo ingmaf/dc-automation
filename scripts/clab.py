@@ -14,7 +14,7 @@ CSV = "docs/topology.csv"
 MGMT = "clab/mgmt.yml"
 GROUPS = "clab/groups.yml"
 NODES = "clab/nodes.yml"
-TOPOLOGY = "tmp/dc.clab.yml"
+TOPOLOGY = "tmp/hq1dc1.clab.yml"
 LOG = "tmp/clab.log"
 
 logging.basicConfig(
