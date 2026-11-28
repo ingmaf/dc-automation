@@ -14,7 +14,7 @@ CSV = "docs/test_topology.csv"
 MGMT = "clab/mgmt.yml"
 GROUPS = "clab/groups.yml"
 NODES = "clab/nodes.yml"
-TOPOLOGY = "tmp/hq1dc1.clab.yml"
+TOPOLOGY = "tmp/dclab.clab.yml"
 LOG = "tmp/clab.log"
 
 logging.basicConfig(
@@ -74,6 +74,7 @@ def main():
     """TBC"""
 
     clab = {
+        'name': "dclab",
         'prefix': ""
     }
     mgmt = get_section('mgmt', MGMT)
