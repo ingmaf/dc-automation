@@ -1,0 +1,45 @@
+#!/bin/bash
+
+# Source NAT
+nft 'add rule ip nat POSTROUTING ip saddr 10.255.1.0/24 oifname "wlp0s20f3" counter masquerade'
+
+# Switches Destination NAT - SSH port forward
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 2201 counter dnat to 10.255.1.1:22'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 2202 counter dnat to 10.255.1.2:22'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 2203 counter dnat to 10.255.1.3:22'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 2204 counter dnat to 10.255.1.4:22'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 2205 counter dnat to 10.255.1.5:22'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 2206 counter dnat to 10.255.1.6:22'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 2207 counter dnat to 10.255.1.7:22'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 2208 counter dnat to 10.255.1.8:22'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 2231 counter dnat to 10.255.1.31:22'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 2232 counter dnat to 10.255.1.32:22'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 2233 counter dnat to 10.255.1.33:22'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 2234 counter dnat to 10.255.1.34:22'
+# Switches Destination NAT - HTTPS port forward
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 44301 counter dnat to 10.255.1.1:443'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 44302 counter dnat to 10.255.1.2:443'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 44303 counter dnat to 10.255.1.3:443'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 44304 counter dnat to 10.255.1.4:443'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 44305 counter dnat to 10.255.1.5:443'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 44306 counter dnat to 10.255.1.6:443'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 44307 counter dnat to 10.255.1.7:443'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 44308 counter dnat to 10.255.1.8:443'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 44331 counter dnat to 10.255.1.31:443'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 44332 counter dnat to 10.255.1.32:443'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 44333 counter dnat to 10.255.1.33:443'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 44334 counter dnat to 10.255.1.34:443'
+# Server Destination NAT - SSH port forward
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 2241 counter dnat to 10.255.1.41:22'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 2242 counter dnat to 10.255.1.42:22'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 2243 counter dnat to 10.255.1.43:22'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 2244 counter dnat to 10.255.1.44:22'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 2245 counter dnat to 10.255.1.45:22'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 2246 counter dnat to 10.255.1.46:22'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 2247 counter dnat to 10.255.1.47:22'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 2248 counter dnat to 10.255.1.48:22'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 2261 counter dnat to 10.255.1.61:22'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 2262 counter dnat to 10.255.1.62:22'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 2263 counter dnat to 10.255.1.63:22'
+nft 'add rule ip nat PREROUTING iifname "wlp0s20f3" tcp dport 2264 counter dnat to 10.255.1.64:22'
+
