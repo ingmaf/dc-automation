@@ -110,3 +110,13 @@ To load startup configs in nodes, use the Ansible inventory generate by containe
 ```
 ansible-playbook -i clab-dclab/ansible-inventory.yml load_startup_configs.yml
 ```
+
+### Direct access to nodes
+
+Adjust the Bash script `scripts/clabserver-nft.sh`.
+
+Copy and execute the script in clab-server to adjust NFTables rules.
+
+After that, from behind the clab-server you can access nodes, for example:
+- SSH to hq1dc1sp1 -> `ssh 10.0.2.109 -l admin -p 2233`
+- HTTPS to hq1dc1sp1 -> using a browser open `https://10.0.2.109:44333/ui`
