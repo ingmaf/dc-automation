@@ -2,7 +2,7 @@
 - name: LOAD STARTUP CONFIG IN DELL SONIC SWITCHES
   hosts: dell_sonic
   vars:
-    webserver_url: "http://10.0.2.109:8080/startup_configs"
+    webserver_url: "http://webserver:8080/startup_configs"
     cleanup_tempfiles: true
   tasks:
     - name: Create temp folder, download startup-config file, copy file to switch, delete temp folder
