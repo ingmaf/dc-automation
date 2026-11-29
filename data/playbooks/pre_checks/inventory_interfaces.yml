@@ -51,7 +51,7 @@
 
     - name: Detect wrong interface names
       ansible.builtin.assert:
-        that: item.name | regex_search(item.name_regex)
+        that: (item.name | regex_search(item.name_regex)) != None
         quiet: true
         fail_msg: "Name {{ item.name }} does not match {{ item.name_regex }}"
       loop: "{{ interfaces }}"
