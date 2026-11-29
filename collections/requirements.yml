@@ -1,0 +1,4 @@
+---
+collections:
+  - name: dellemc.enterprise_sonic
+    source: https://galaxy.ansible.com
