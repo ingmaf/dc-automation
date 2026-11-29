@@ -6,7 +6,7 @@ sudo docker compose start
 # AWX EE
 
 sudo docker pull quay.io/ansible/awx-ee:latest
-sudo docker build --no-cache -f awx-ee/Dockerfile -t awx-ee:local .
+sudo docker build --no-cache -f dockers/awx-ee/Dockerfile -t awx-ee:local .
 
 sudo docker run -d --name awx --volume "$PWD/data":/workspace awx-ee:local
 
