@@ -1,4 +1,7 @@
 ---
 collections:
+  - name: community.general
+    version: "<11.0.0"
+    source: https://galaxy.ansible.com
   - name: dellemc.enterprise_sonic
     source: https://galaxy.ansible.com
