@@ -16,6 +16,8 @@ Device interconnections:
 - For production -> `docs/prod_topology.csv`
 - For testing -> `docs/test_topology.csv`
 
+Dockers: `docs/dockers.md`
+
 ## Testing
 
 ### Requirements
