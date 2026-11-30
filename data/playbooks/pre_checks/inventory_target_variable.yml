@@ -1,7 +1,6 @@
 ---
 - name: PRINT TARGET VARIABLE
   hosts: fabric
-  gather_facts: false
   tasks:
 
     - name: Print target variable passed with extra-vars

@@ -4,7 +4,6 @@
 
 - name: PRINT INTERFACES
   hosts: fabric
-  gather_facts: false
   tasks:
 
     - name: Summary
@@ -45,7 +44,6 @@
 
 - name: CHECK INTERFACES
   hosts: fabric
-  gather_facts: false
   tags: checks
   tasks:
 
